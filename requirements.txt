@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langgraph
+tavily-python
+sentence-transformers
+pydantic
+python-dotenv
